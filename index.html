@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hướng dẫn sử dụng VFaceIn trên Web Portal và ứng dụng di động theo vai trò.">
+  <meta name="theme-color" content="#174ea6">
+  <title>Hướng dẫn sử dụng VFaceIn</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <link rel="stylesheet" href="assets/manual.css">
+  <script src="assets/guide.js"></script>
+</head>
+<body>
+  <div id="app">Đang tải hướng dẫn sử dụng...</div>
+  <script>
+    window.$docsify = {
+      name: 'Hướng dẫn sử dụng',
+      homepage: 'docs/overview.md',
+      loadSidebar: true,
+      alias: { '/.*/_sidebar.md': '/_sidebar.md' },
+      auto2top: true,
+      subMaxLevel: 2,
+      maxLevel: 0,
+      relativePath: false,
+      basePath: './',
+      themeColor: '#174ea6',
+      search: { placeholder: 'Tìm chức năng hoặc thao tác...', noData: 'Không tìm thấy hướng dẫn phù hợp.', depth: 3, pathNamespaces: ['/'] },
+      pagination: { previousText: 'Trang trước', nextText: 'Trang sau', crossChapter: true },
+      plugins: [function (hook) {
+        hook.beforeEach(function (markdown) { return window.manualGuide.beforeEach(markdown); });
+        hook.doneEach(function () {
+          window.manualGuide.render();
+          var article = document.querySelector('.markdown-section');
+          if (article) article.setAttribute('aria-label', 'Nội dung hướng dẫn');
+          var search = document.querySelector('.search input');
+          if (search) search.setAttribute('aria-label', 'Tìm kiếm hướng dẫn');
+          document.querySelectorAll('.markdown-section img').forEach(function (img) {
+            img.loading = 'lazy';
+            img.decoding = 'async';
+          });
+        });
+      }]
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+</body>
+</html>
