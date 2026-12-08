@@ -33,6 +33,9 @@ Không đặt tài khoản, mật khẩu, token, dữ liệu nhân sự thật h
 - Giao diện: `assets/manual.css`.
 - Điểm nhấn trên ảnh và biểu tượng nút: `assets/guide.js`. Dùng `[[fig:web-company]]` để chèn ảnh đã đánh số, `[[btn:Tải lại|refresh]]` để hiện biểu tượng nút trong bước hướng dẫn. Khai báo nguồn ảnh và tọa độ phần trăm của các khung trong `figures`; kiểm tra khung ở desktop và điện thoại sau khi thay ảnh.
 - Trang vào: `index.html`; `manual.html` chuyển tiếp để giữ URL cũ có hash.
+- Tìm kiếm: tự viết trong `assets/guide.js` (không dùng plugin search của Docsify) để gõ không dấu vẫn ra kết quả. Chỉ mục lấy từ các trang có trong `_sidebar.md`, chia theo tiêu đề.
+- Bộ nhớ đệm: `index.html` gắn `?v=<mã bản dựng>` vào CSS, JS và ảnh; workflow Pages thay `__BUILD__` bằng mã commit, chạy tại máy thì luôn tải bản mới. Docsify được ghim bản `4.13.1`, pagination `2.10.1`; muốn nâng bản thì sửa trong `index.html` và kiểm tra lại.
+- Phiên bản hiển thị ở đầu mỗi trang Web/Mobile lấy từ hằng `versions` trong `assets/guide.js`; cập nhật cùng `docs/whats-new.md`.
 
 Mỗi trang cần có tên màn, đường dẫn, vai trò, các bước thao tác và ghi chú khi chức năng chưa được xác minh. Khi thay đổi giao diện, cập nhật [nguồn và phạm vi xác minh](docs/sources.md).
 

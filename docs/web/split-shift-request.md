@@ -1,6 +1,6 @@
 # Đơn ca gãy
 
-**Màn:** `/admin/split-shift-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
+**Đường dẫn:** `/admin/split-shift-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
 
 [[fig:web-split]]
 

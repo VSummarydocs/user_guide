@@ -4,12 +4,10 @@
   - [Quyền truy cập](/docs/permissions.md)
   - [Tính năng mới theo phiên bản](/docs/whats-new.md)
 - **Web Portal · Chung**
-  - [Đăng nhập và đặt lại mật khẩu](/docs/web/auth.md)
-  - [Màn Đăng nhập](/docs/web/login.md)
-  - [Màn Quên mật khẩu](/docs/web/reset-password.md)
-  - [Trang chủ và thống kê](/docs/web/home-dashboard.md)
-  - [Màn Trang chủ](/docs/web/home.md)
-  - [Màn Thống kê](/docs/web/dashboard.md)
+  - [Đăng nhập](/docs/web/login.md)
+  - [Quên mật khẩu](/docs/web/reset-password.md)
+  - [Trang chủ](/docs/web/home.md)
+  - [Thống kê](/docs/web/dashboard.md)
 - **Web Portal · Dữ liệu nhân sự**
   - [Công ty](/docs/web/company.md)
   - [Bộ phận](/docs/web/department.md)
@@ -17,9 +15,8 @@
   - [Định mức phép](/docs/web/leave-entitlement.md)
   - [Tài khoản quản trị](/docs/web/admin-user.md)
 - **Web Portal · Vận hành**
-  - [Chấm công hôm nay và chốt công](/docs/web/attendance.md)
-  - [Màn Chấm công hôm nay](/docs/web/attendance-today.md)
-  - [Màn Chốt công](/docs/web/closed-periods.md)
+  - [Chấm công hôm nay](/docs/web/attendance-today.md)
+  - [Chốt công](/docs/web/closed-periods.md)
   - [Địa điểm chấm công](/docs/web/work-location.md)
   - [Lịch làm việc](/docs/web/work-calendar.md)
   - [Thiết bị](/docs/web/device.md)

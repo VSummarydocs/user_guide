@@ -1,4 +1,4 @@
-# Màn Trang chủ
+# Trang chủ
 
 **Đường dẫn:** `/admin` · **Vai trò:** Admin, Manager theo thẻ được cấp.
 

@@ -1,6 +1,6 @@
 # Công ty
 
-**Màn:** `/admin/company` · **Vai trò:** Admin.
+**Đường dẫn:** `/admin/company` · **Vai trò:** Admin.
 
 [[fig:web-company]]
 

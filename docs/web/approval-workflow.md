@@ -1,6 +1,6 @@
 # Quy trình duyệt
 
-**Màn:** `/admin/approval-workflow` · **Vai trò:** Admin.
+**Đường dẫn:** `/admin/approval-workflow` · **Vai trò:** Admin.
 
 [[fig:web-approval]]
 

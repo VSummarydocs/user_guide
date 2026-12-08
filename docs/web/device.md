@@ -1,6 +1,6 @@
 # Thiết bị
 
-**Màn:** `/admin/device` · **Vai trò:** Admin.
+**Đường dẫn:** `/admin/device` · **Vai trò:** Admin.
 
 [[fig:web-device]]
 

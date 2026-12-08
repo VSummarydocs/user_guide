@@ -1,6 +1,6 @@
 # Tài khoản quản trị
 
-**Màn:** `/admin/admin-user` · **Vai trò:** Admin.
+**Đường dẫn:** `/admin/admin-user` · **Vai trò:** Admin.
 
 [[fig:web-admin-user]]
 

@@ -1,6 +1,6 @@
 # Đơn tăng ca
 
-**Màn:** `/admin/ot-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
+**Đường dẫn:** `/admin/ot-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
 
 [[fig:web-ot]]
 

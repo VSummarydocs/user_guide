@@ -35,7 +35,7 @@ Xem [Nhân viên](/docs/web/staff.md) và [Tài khoản quản trị](/docs/web/
 - Ngày vắng tô đỏ; ngày thiếu checkout nhưng có chấm công và 0 giờ tô vàng. Hôm nay và ngày tương lai chưa được tính vắng.
 - Ký hiệu phép: **AL** có lương, **UL** không lương, **SK** nghỉ ốm; nửa ngày có dạng **AL/2**. Chú giải có trên màn hình và trong tệp Excel.
 
-Xem [Chấm công và chốt công](/docs/web/attendance.md).
+Xem [Bảng công trên màn Chấm công hôm nay](/docs/web/attendance-today.md?id=bảng-công) và [màn Chốt công](/docs/web/closed-periods.md).
 
 ## Những thay đổi liên quan khác
 

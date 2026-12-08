@@ -1,6 +1,6 @@
 # Định mức phép
 
-**Màn:** `/admin/leave-entitlement` · **Vai trò:** Admin, Manager theo quyền được cấp.
+**Đường dẫn:** `/admin/leave-entitlement` · **Vai trò:** Admin, Manager theo quyền được cấp.
 
 [[fig:web-entitlement]]
 

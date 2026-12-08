@@ -1,6 +1,6 @@
 # Ngày lễ
 
-**Màn:** `/admin/holiday` · **Vai trò:** Admin; quyền Manager chưa được xác nhận.
+**Đường dẫn:** `/admin/holiday` · **Vai trò:** Admin; quyền Manager chưa được xác nhận.
 
 [[fig:web-holiday]]
 

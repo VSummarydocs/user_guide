@@ -1,6 +1,6 @@
 # Đơn làm việc từ xa
 
-**Màn:** `/admin/remote-work-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
+**Đường dẫn:** `/admin/remote-work-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
 
 [[fig:web-remote]]
 

@@ -45,6 +45,10 @@ def main() -> int:
             target = ROOT / link.lstrip("/") if link.startswith("/") else document.parent / link
             if not target.is_file():
                 failures.append(f"{document.relative_to(ROOT)} -> {raw_link}")
+        # Liên kết trong khối HTML (ví dụ thẻ vai trò ở trang Tổng quan) dùng dạng href="#/docs/...".
+        for route in re.findall(r'href="#(/docs/[^"?#]+)', content):
+            if not (ROOT / (route.lstrip("/") + ("" if route.endswith(".md") else ".md"))).is_file():
+                failures.append(f"{document.relative_to(ROOT)} -> #{route}")
 
     sidebar = (ROOT / "_sidebar.md").read_text(encoding="utf-8")
     sidebar_routes = {path for path in LINK.findall(sidebar) if path.startswith("/docs/")}
@@ -53,7 +57,7 @@ def main() -> int:
         if route not in sidebar_routes:
             failures.append(f"No sidebar entry: {route}")
 
-    web_overview = {"auth.md", "home-dashboard.md", "requests.md", "attendance.md"}
+    web_overview = {"requests.md"}
     for document in (ROOT / "docs" / "web").glob("*.md"):
         if document.name in web_overview:
             continue

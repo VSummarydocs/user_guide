@@ -1,6 +1,6 @@
 # Đơn nghỉ phép
 
-**Màn:** `/admin/leave-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
+**Đường dẫn:** `/admin/leave-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
 
 [[fig:web-leave]]
 

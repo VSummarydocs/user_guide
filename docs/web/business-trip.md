@@ -1,6 +1,6 @@
 # Đơn công tác
 
-**Màn:** `/admin/business-trip` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
+**Đường dẫn:** `/admin/business-trip` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
 
 [[fig:web-trip]]
 

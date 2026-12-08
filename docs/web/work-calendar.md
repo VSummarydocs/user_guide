@@ -1,6 +1,6 @@
 # Lịch làm việc
 
-**Màn:** `/admin/work-calendar` · **Vai trò:** Admin; Manager thấy màn theo menu được cấp.
+**Đường dẫn:** `/admin/work-calendar` · **Vai trò:** Admin; Manager thấy màn theo menu được cấp.
 
 [[fig:web-calendar]]
 

@@ -1,6 +1,6 @@
 # Bộ phận
 
-**Màn:** `/admin/department` · **Vai trò:** Admin; Manager thấy màn trong menu nhưng quyền sửa phụ thuộc cấu hình.
+**Đường dẫn:** `/admin/department` · **Vai trò:** Admin; Manager thấy màn trong menu nhưng quyền sửa phụ thuộc cấu hình.
 
 [[fig:web-department]]
 

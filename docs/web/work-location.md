@@ -1,6 +1,6 @@
 # Địa điểm chấm công
 
-**Màn:** `/admin/work-location` · **Vai trò:** Admin xem/tạo/sửa/xóa; Manager xem trong menu được cấp.
+**Đường dẫn:** `/admin/work-location` · **Vai trò:** Admin xem/tạo/sửa/xóa; Manager xem trong menu được cấp.
 
 [[fig:web-location]]
 

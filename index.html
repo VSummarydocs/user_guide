@@ -10,9 +10,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
-  <link rel="stylesheet" href="assets/manual.css">
-  <script src="assets/guide.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/themes/vue.css">
+  <script>
+    // Mã bản dựng gắn vào CSS/JS/ảnh để trình duyệt không giữ bản cũ sau mỗi lần cập nhật.
+    // Workflow GitHub Pages thay __BUILD__ bằng mã commit; khi chạy tại máy thì luôn lấy bản mới.
+    (function () {
+      var build = '__BUILD__';
+      if (build.indexOf('__') === 0) build = 'dev-' + Date.now();
+      window.MANUAL_BUILD = build;
+      // Docsify tự cuộn theo trang/tiêu đề; không để trình duyệt khôi phục vị trí cũ khi tải lại.
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      document.write('<link rel="stylesheet" href="assets/manual.css?v=' + build + '">' +
+        '<script src="assets/guide.js?v=' + build + '"><\/script>');
+    }());
+  </script>
 </head>
 <body>
   <div id="app">Đang tải hướng dẫn sử dụng...</div>
@@ -28,27 +39,28 @@
       relativePath: false,
       basePath: './',
       themeColor: '#174ea6',
-      search: { placeholder: 'Tìm chức năng hoặc thao tác...', noData: 'Không tìm thấy hướng dẫn phù hợp.', depth: 3, pathNamespaces: ['/'] },
+      // Luôn hỏi lại máy chủ khi tải Markdown, để menu và nội dung mới hiện ngay sau khi cập nhật.
+      requestHeaders: { 'cache-control': 'no-cache' },
       pagination: { previousText: 'Trang trước', nextText: 'Trang sau', crossChapter: true },
       plugins: [function (hook) {
+        hook.mounted(function () { window.manualGuide.mountSearch(); });
         hook.beforeEach(function (markdown) { return window.manualGuide.beforeEach(markdown); });
         hook.doneEach(function () {
-          window.manualGuide.render();
-          var article = document.querySelector('.markdown-section');
-          if (article) article.setAttribute('aria-label', 'Nội dung hướng dẫn');
-          var search = document.querySelector('.search input');
-          if (search) search.setAttribute('aria-label', 'Tìm kiếm hướng dẫn');
           document.querySelectorAll('.markdown-section img').forEach(function (img) {
             img.loading = 'lazy';
             img.decoding = 'async';
           });
+          window.manualGuide.render();
+          window.manualGuide.settleScroll();
+          setTimeout(function () { window.manualGuide.spy(); }, 60);
+          var article = document.querySelector('.markdown-section');
+          if (article) article.setAttribute('aria-label', 'Nội dung hướng dẫn');
         });
       }]
     };
   </script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/plugins/zoom-image.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify-pagination@2.10.1/dist/docsify-pagination.min.js"></script>
 </body>
 </html>

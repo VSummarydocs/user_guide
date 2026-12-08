@@ -1,17 +1,48 @@
 # Hướng dẫn sử dụng VFaceIn
 
-Tài liệu này giúp nhân viên, trưởng phòng và quản trị viên tìm đúng thao tác trên **Web Portal** và **ứng dụng di động**. Chọn vai trò ở menu bên trái, sau đó mở màn hình cần dùng. Nội dung được viết theo các màn đã khảo sát trực tiếp trên Web Portal và ứng dụng di động.
+Tài liệu này giúp nhân viên, trưởng phòng và quản trị viên tìm đúng thao tác trên **Web Portal** và **ứng dụng di động**. Chọn vai trò của bạn bên dưới để xem các việc hay làm nhất, hoặc mở màn hình cần dùng ở menu bên trái. Nội dung được viết theo các màn đã khảo sát trực tiếp trên Web Portal và ứng dụng di động.
 
 **Phiên bản đối chiếu ngày 03/12/2026:** Web `v0.33.0`, Mobile `v1.2.10+105`. Xem [tính năng mới theo phiên bản](/docs/whats-new.md).
 
-## Chọn nơi làm việc
+## Chọn vai trò của bạn
 
-| Bạn cần làm gì? | Mở hướng dẫn |
-|---|---|
-| Chấm công, xem ngày công, gửi đơn, sửa hồ sơ cá nhân | [Ứng dụng di động](/docs/mobile/setup.md) |
-| Xem và xử lý yêu cầu của phòng ban | [Trưởng phòng trên Mobile](/docs/mobile/manager.md) hoặc [Đơn từ trên Web](/docs/web/requests.md) |
-| Cấu hình công ty, bộ phận, nhân viên, lịch, địa điểm, thiết bị | [Web Portal](/docs/getting-started.md) |
-| Xem báo cáo và dữ liệu chấm công | [Trang chủ và thống kê](/docs/web/home-dashboard.md), [Chấm công](/docs/web/attendance.md) |
+<div class="role-cards">
+  <div class="role-card">
+    <span class="role-card-tag">Nhân viên</span>
+    <h3>Chấm công và gửi đơn</h3>
+    <p>Dùng ứng dụng VFaceIn trên điện thoại.</p>
+    <ul>
+      <li><a href="#/docs/mobile/setup">Cài đặt và đăng nhập</a></li>
+      <li><a href="#/docs/mobile/check-in">Chấm công bằng khuôn mặt hoặc QR</a></li>
+      <li><a href="#/docs/mobile/requests">Gửi và theo dõi đơn</a></li>
+      <li><a href="#/docs/mobile/history-notifications">Xem lịch sử và thông báo</a></li>
+      <li><a href="#/docs/mobile/profile">Hồ sơ và cài đặt</a></li>
+    </ul>
+  </div>
+  <div class="role-card is-manager">
+    <span class="role-card-tag">Trưởng phòng</span>
+    <h3>Theo dõi phòng ban và duyệt đơn</h3>
+    <p>Duyệt nhanh trên điện thoại, xem chi tiết trên Web Portal.</p>
+    <ul>
+      <li><a href="#/docs/mobile/manager">Quản lý và duyệt trên Mobile</a></li>
+      <li><a href="#/docs/web/requests">Xử lý đơn từ trên Web</a></li>
+      <li><a href="#/docs/web/attendance-today">Chấm công hôm nay</a></li>
+      <li><a href="#/docs/web/dashboard">Thống kê chấm công</a></li>
+    </ul>
+  </div>
+  <div class="role-card is-admin">
+    <span class="role-card-tag">Quản trị viên</span>
+    <h3>Cấu hình hệ thống và chốt công</h3>
+    <p>Thiết lập dữ liệu, lịch làm việc và chốt công trên Web Portal.</p>
+    <ul>
+      <li><a href="#/docs/getting-started">Bắt đầu trên Web Portal</a></li>
+      <li><a href="#/docs/web/staff">Quản lý nhân viên</a></li>
+      <li><a href="#/docs/web/work-calendar">Lịch làm việc</a></li>
+      <li><a href="#/docs/web/closed-periods">Chốt công</a></li>
+      <li><a href="#/docs/mobile/admin">Thống kê và duyệt trên Mobile</a></li>
+    </ul>
+  </div>
+</div>
 
 ## Cách đọc hướng dẫn
 

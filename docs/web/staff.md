@@ -1,6 +1,6 @@
 # Nhân viên
 
-**Màn:** `/admin/staff` · **Vai trò:** Admin, Manager trong phạm vi được cấp.
+**Đường dẫn:** `/admin/staff` · **Vai trò:** Admin, Manager trong phạm vi được cấp.
 
 [[fig:web-staff]]
 

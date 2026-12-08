@@ -1,6 +1,6 @@
 # Đơn bổ sung công
 
-**Màn:** `/admin/time-track-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
+**Đường dẫn:** `/admin/time-track-request` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
 
 [[fig:web-time]]
 
@@ -8,7 +8,7 @@
 
 Mở **Đơn từ → Chấm công bổ sung**. Chọn trạng thái **Tất cả**, **Chờ duyệt**, **Đã duyệt**, **Từ chối** hoặc **Đã huỷ**; dùng **Chọn nhân viên** / **Lọc nâng cao** khi cần.
 
-Chọn **Xem chi tiết** để kiểm tra ngày, giờ vào/ra được đề nghị và lý do bổ sung. Đối chiếu với [chấm công hôm nay](/docs/web/attendance.md) hoặc dữ liệu kỳ liên quan trước khi ra quyết định. Nếu có nút **Xóa** trên đơn, chỉ dùng khi đúng quyền và đúng đối tượng.
+Chọn **Xem chi tiết** để kiểm tra ngày, giờ vào/ra được đề nghị và lý do bổ sung. Đối chiếu với [chấm công hôm nay](/docs/web/attendance-today.md) hoặc dữ liệu kỳ liên quan trước khi ra quyết định. Nếu có nút **Xóa** trên đơn, chỉ dùng khi đúng quyền và đúng đối tượng.
 
 > Hộp thoại chi tiết và bộ lọc đã được mở; quyết định và xóa chưa được xác minh.
 

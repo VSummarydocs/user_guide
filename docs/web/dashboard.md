@@ -1,4 +1,4 @@
-# Màn Thống kê
+# Thống kê
 
 **Đường dẫn:** `/admin/dashboard` · **Vai trò:** Admin, Manager theo phạm vi được cấp.
 

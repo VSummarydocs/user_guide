@@ -41,7 +41,7 @@ Sửa các trường cần thiết. Ở **Vị trí địa lý**, chạm ô đ�
 
 ## Duyệt đơn
 
-Tab **Đơn từ** của Quản trị viên giống của Trưởng phòng: khu vực **Cần bạn duyệt** ở trên và **Đơn của tôi** ở dưới. Xem các bước ở [Trưởng phòng · Duyệt đơn](/docs/mobile/manager.md). Chọn [[btn:Xem đơn đã xử lý|view]] để xem lại các đơn đã xử lý.
+Tab **Đơn từ** của Quản trị viên giống của Trưởng phòng: khu vực **Cần bạn duyệt** ở trên và **Đơn của tôi** ở dưới. Xem các bước ở [Trưởng phòng · Duyệt đơn](/docs/mobile/manager.md?id=duyệt-đơn). Chọn [[btn:Xem đơn đã xử lý|view]] để xem lại các đơn đã xử lý.
 
 ## Các nút của tab Công ty
 

@@ -1,4 +1,4 @@
-# Màn Chốt công
+# Chốt công
 
 **Đường dẫn:** `/admin/attendance/closed-periods` · **Vai trò:** Admin.
 
@@ -16,6 +16,6 @@
 
 1. Chọn **Tháng** (khung 1) và **Năm** (khung 2).
 2. Chọn [[btn:Xem bảng công|view]] (khung 3) để rà soát bảng công của toàn bộ nhân viên trước khi chốt. Nếu kỳ đã chốt, hệ thống mở bản đã chốt để xem lại.
-3. Chỉ chọn xác nhận chốt ở bước sau khi đã đối chiếu kỳ, nhân viên, ngày nghỉ và số giờ. Chọn [[btn:Hủy|close]] nếu chưa sẵn sàng.
+3. Chỉ chọn xác nhận chốt ở bước sau khi đã đối chiếu kỳ, nhân viên, ngày nghỉ và số giờ. Chọn [[btn:Hủy|close]] nếu chưa sẵn sàng. Cách đọc ký hiệu trên bảng công xem ở [Bảng công](/docs/web/attendance-today.md?id=bảng-công).
 
 > Bước xác nhận chốt cuối cùng chưa được thực hiện trong khảo sát. Manager không được mở trực tiếp màn này.
